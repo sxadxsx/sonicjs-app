@@ -15,7 +15,7 @@
   "dependencies": {
     "@sonicjs-cms/core": "^3.0.0-beta.26",
     "drizzle-orm": "^0.44.7",
-    "hono": "^4.12.32",
+    "hono": "^5.0.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
